@@ -1,5 +1,5 @@
 # Speedway
-1. Get all the downloaded data under the same main directory. These should be the "*.xme" files, and should include at least one file with the letters "baro" in its filename, which is the air pressure data. At the time of writing there were three.
+1. Get all the downloaded data under the same main directory. These should be the "*.xle" files, and should include at least one file with the letters "baro" in its filename, which is the air pressure data. At the time of writing there were three.
 2. Using "R" open the AllProcessing.Rmd script
 3. Edit the DataDirectory parameter to point to where all the data is.
 4. Edit the OutputDataDirectory parameter to point to a directory where you want the output files to be written to.
