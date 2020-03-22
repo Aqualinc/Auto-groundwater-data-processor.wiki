@@ -1,13 +1,7 @@
-The comparison is carried out by a code chunk in the "Autoprocessing.RMD" script.  
-This code is quite custom, as the input data and file locations are likely to vary from download to download.  
-With time, and repeated use, this will (hopefully) get better defined.
-
-Manual dip data is retrieved from the fieldsheet spreadsheets that are compiled during the downloading.  
-The logged data needs to be barometrically and sensor-offset corrected, and preferably concatenated with previous old data.
-
+The comparison of manual dips to logged depths is carried out to determine if an offset exists, indicating further investigation is required, and possibly correction.
 The primary output of the processing is a table called "DippedQC.csv"
 
-This table has a line for each APP bore that is listed in the latest download monitoring spreadsheet.
+This table has a line for each APP bore listed in the latest download monitoring spreadsheet.
 The table lists:
 * the time and depth of the manual dips at the start of the download period,
 * the time and depth of the logged depth that occurred at the nearest time to the manual dip
@@ -27,5 +21,12 @@ Alternatively an offset of 10 cm at the end, and an offset of 0 cm at the start,
 In some cases, logged data are not available at the same time as the manual dip. This is indicated by the time difference data. For example, a dip may have occurred on Friday, but for whatever reason the logged data was downloaded on the previous Monday. So the manual to logger comparison is probably not valid.   
 If no manual dip is available, then NA values are returned.
 
+#Code details
+The comparison is carried out by a code chunk in the "Autoprocessing.RMD" script.  
+This code is quite custom, as the input data and file locations are likely to vary from download to download.  
+With time, and repeated use, this will (hopefully) get better defined.
 
+#Manual dip data
+Manual dip data is retrieved from the fieldsheet spreadsheets that are compiled during the downloading.  
+The logged data needs to be barometrically and sensor-offset corrected, and preferably concatenated with previous old data.
 
